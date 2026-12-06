@@ -1,6 +1,4 @@
-// 1. Copy this file to src/js/firebase-config.js
-// 2. Replace every placeholder with values from Firebase Console > Project settings > Your apps.
-// This is the Firebase WEB app config. Never paste service-account JSON or private payment keys here.
+
 export const firebaseConfig = {
   apiKey: "AIzaSyCfNuVMwxwuidtjp0roGNnugwwFik39wEM",
   authDomain: "arpnext-4d14d.firebaseapp.com",
