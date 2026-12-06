@@ -1,11 +1,11 @@
 /* ArpNext Phase 1 — minimal public-site design system */
 :root {
-    --primary: #7155e8;
-    --primary-dark: #5e43d2;
+    --primary: #393939;
+    --primary-dark: #000000;
     --secondary: #4f6fe8;
     --ink: #172033;
     --text: #202a3b;
-    --muted: #788197;
+    --muted: #48536d;
     --line: #e9eaf1;
     --surface: #f7f8fc;
     --white: #fff;
@@ -15,11 +15,11 @@
 
 /* ArpNext Dark Theme */
 [data-theme="dark"] {
-    --ink: #f1f3fa;
+    --ink: #000000;
     --text: #e2e6f0;
-    --muted: #a0a9bd;
-    --line: #30394d;
-    --surface: #202a3b;
+    --muted: #000000;
+    --line: #4c5873;
+    --surface: #444e61;
     --white: #151c2b;
     --shadow: 0 18px 50px rgba(0, 0, 0, .25);
 }
@@ -60,11 +60,11 @@ button {
 
 
 * {
-    box-sizing: border-box
+    box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth
+    scroll-behavior: smooth;
 }
 
 body {
@@ -73,7 +73,7 @@ body {
     color: var(--text);
     font-family: "DM Sans", sans-serif;
     font-size: 15px;
-    line-height: 1.65
+    line-height: 1.65;
 }
 
 a {
